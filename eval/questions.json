@@ -1,0 +1,14 @@
+[
+  {"q": "What is the candidate's CGPA?", "expect": ["9.938"], "section": "Academic Details"},
+  {"q": "What is his Topcoder rating?", "expect": ["1496"], "section": "Extra Curricular Activities"},
+  {"q": "Which databases has he worked with?", "expect": ["MySQL"], "section": "Computer Skills"},
+  {"q": "List every project mentioned in the resume.", "expect": ["MKL", "Video Surveillance", "Captcha", "Object Recognition", "Non Photo-realistic", "Knowledge Management", "Funny Cell"], "section": "Other Projects"},
+  {"q": "What programming languages does he know?", "expect": ["Java", "Python", "Perl", "Prolog"], "section": "Computer Skills"},
+  {"q": "Where did he do his research internship and with whom?", "expect": ["Microsoft Research", "Manik Varma"], "section": "Major Projects"},
+  {"q": "What was his JEE rank?", "expect": ["83"], "section": "Scholastic Achievements"},
+  {"q": "What awards did he win for research?", "expect": ["SURA", "Kalpana Chawla"], "section": "Scholastic Achievements"},
+  {"q": "What technique was used in the unsupervised video surveillance project?", "expect": ["pLSA"], "section": "Major Projects"},
+  {"q": "What did he do as part of the System Administrator team?", "expect": ["100 client", "10 servers"], "section": "Position Of Responsibility"},
+  {"q": "Which school did he attend for Class XII and what was his score?", "expect": ["Bal Bharati", "90.2"], "section": "Academic Details"},
+  {"q": "Does the candidate have any AWS certifications?", "expect_not_found": true, "section": null}
+]

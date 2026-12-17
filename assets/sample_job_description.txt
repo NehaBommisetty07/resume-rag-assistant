@@ -1,0 +1,23 @@
+Machine Learning Engineer, Computer Vision
+
+About the role
+We are looking for a Machine Learning Engineer to build and ship computer vision models that run in production. You will own models end to end: from data and experiments to deployment and monitoring.
+
+What you'll do
+- Design, train and evaluate deep learning models for image classification, detection and video understanding.
+- Turn research prototypes into reliable services with clean, tested Python code.
+- Build data pipelines and run experiments to improve model accuracy and latency.
+- Deploy models with Docker on AWS and monitor them in production.
+- Work with product and engineering teams and communicate results clearly.
+
+Requirements
+- 2+ years of experience with Python and machine learning.
+- Strong foundations in computer vision, statistics and optimization.
+- Hands-on experience with PyTorch or TensorFlow, and OpenCV.
+- Comfortable with SQL, Git and Linux.
+- Experience with Docker and a cloud platform (AWS preferred).
+
+Nice to have
+- Publications or research experience in computer vision or machine learning.
+- Experience with C++ for performance-critical code.
+- Familiarity with MLOps tools such as MLflow.
