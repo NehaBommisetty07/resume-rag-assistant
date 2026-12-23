@@ -4,6 +4,16 @@ Upload one or more resumes and chat with an **AI agent** that plans, calls tools
 
 👉 **Live demo:** https://resume-rag-assistant-rtpppktwtddpn9jypg9shx.streamlit.app/
 
+### 🆕 What's new in v2
+
+- **Agentic chat**: the AI calls tools over your resumes and shows its steps
+- **Correct, cited answers**: 12/12 on the evaluation set (v1 missed items and had no citations)
+- **Fixed the live demo**: v1 broke when Groq retired its model; v2 picks an available model automatically
+- **New features**: ATS-readiness score, job-description matching and ranking, multi-resume comparison, interview prep
+- **Lighter and tested**: 5 dependencies instead of 115, 47 tests, CI, Docker
+
+Full old-vs-new comparison: [CHANGELOG.md](CHANGELOG.md)
+
 ---
 
 ## What it does
@@ -86,7 +96,7 @@ Answer + cited sources
 | No text cleanup | `classiﬁers` (ligature) and `previ-ously` broke search | NFKC normalisation, de-hyphenation, bullet repair |
 | No section awareness | Chunks split mid-section and lost their heading | Sections detected and kept as labelled blocks |
 | No chat memory, `max_tokens=512` | Follow-ups failed and long answers were cut off | Last 8 messages kept; 3000-token answers |
-| ~100 pinned packages incl. torch | Slow, fragile deploys | **5 dependencies**: no torch, no model download, fast cold start |
+| 115 pinned packages incl. torch | Slow, fragile deploys | **5 dependencies**: no torch, no model download, fast cold start |
 | Hard-coded `llama-3.3-70b-versatile` | When Groq retired the model, every question failed with a 404 | Asks Groq which models are available; if a model is retired or hits the free-tier rate limit (8k tokens/min), the next model answers instead. Model picker in the sidebar |
 
 **Why BM25 and not embeddings for the fallback?** Resume questions name exact terms such as "MySQL", "IIT Delhi" or "Kubernetes". Lexical search matches those reliably, while small embedding models blur them. BM25 also needs no model download. In the common case retrieval isn't needed at all.
